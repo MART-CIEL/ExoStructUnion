@@ -1,3 +1,4 @@
+
 #include <iostream>
 #include <cstring>
 using namespace std;
@@ -42,7 +43,7 @@ struct SCasier
 
 int main()
 {
-    cout << " PROGRAMME TRANSGERBEUR " << endl;
+    cout << "=== PROGRAMME TRANSGERBEUR ===" << endl;
 
     // 1. Declarer et initialiser un rouleau ro1
     SRouleau ro1 = { 12.5f, 1001 };
@@ -85,4 +86,31 @@ int main()
 
     tabCasier[0] = c1;
     tabCasier[2] = c2;
+
+    // 8. Affichage des tailles avec sizeof
+    cout << "\n=== TAILLES MEMOIRE ===" << endl;
+
+    cout << "int : " << sizeof(int) << " octets" << endl;
+    cout << "float : " << sizeof(float) << " octets" << endl;
+    cout << "EEtat : " << sizeof(EEtat) << " octets" << endl;
+
+    cout << "SPalette : " << sizeof(SPalette) << " octets" << endl;
+    cout << "SRouleau : " << sizeof(SRouleau) << " octets" << endl;
+    cout << "UContenu : " << sizeof(UContenu) << " octets" << endl;
+    cout << "SCasier : " << sizeof(SCasier) << " octets" << endl;
+
+    cout << "Tableau : "
+         << sizeof(tabCasier) << " octets" << endl;
+
+    // Comparaison union et structure
+    struct SContenu
+    {
+        SPalette palette;
+        SRouleau rouleau;
+    };
+
+    cout << "SContenu : "
+         << sizeof(SContenu) << " octets" << endl;
+
+    return 0;
 }
