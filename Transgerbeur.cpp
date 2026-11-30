@@ -112,5 +112,5 @@ int main()
     cout << "SContenu : "
          << sizeof(SContenu) << " octets" << endl;
 
-    return 0;
+    return 0; 
 }
