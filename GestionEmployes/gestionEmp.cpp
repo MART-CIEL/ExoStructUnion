@@ -61,7 +61,17 @@ int main()
     cout << "Bonjours et bienvenue dans le progamme gestionEmp" << endl;
 	saisirEmploye(employe);
 
-
+    cout << "\nInformations de l'employe : " << endl;
+    cout << "Nom : " << employe.nom << endl;
+    cout << "Prenom : " << employe.prenom << endl;
+    cout << "\nDate d'embauche : "
+        << employe.dateEmbauche.jour << "/"
+        << employe.dateEmbauche.mois << "/"
+        << employe.dateEmbauche.annee << endl;
+    cout << "Date de prise de fonction : "
+        << employe.datePriseFonction.jour << "/"
+        << employe.datePriseFonction.mois << "/"
+        << employe.datePriseFonction.annee << endl;
 	return 0;
 }
  
