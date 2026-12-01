@@ -1,5 +1,4 @@
 #include <iostream>
-
 using namespace std;
 
 struct SDate
@@ -18,8 +17,51 @@ struct SEmploye
     SDate datePriseFonction;
 };
 
+void saisirEmploye(SEmploye& employe)
+{
+    cout << "Nom : \n";
+    (cin, employe.nom);
+
+    cout << "Prenom : ";
+    (cin, employe.prenom);
+
+    cout << "\nDate d'embauche : " << endl;
+
+    cout << "Jour : ";
+    cin >> employe.dateEmbauche.jour;
+
+    cout << "Mois : ";
+    cin >> employe.dateEmbauche.mois;
+
+    cout << "Annee : ";
+    cin >> employe.dateEmbauche.annee;
+
+    cout << "\nDate de prise de fonction" << endl;
+
+    cout << "Jour : ";
+    cin >> employe.datePriseFonction.jour;
+
+    cout << "Mois : ";
+    cin >> employe.datePriseFonction.mois;
+
+    cout << "Annee : ";
+    cin >> employe.datePriseFonction.annee;
+}
+
 int main()
 {
-	cout << "Bonjours et bienvenue dans	le progamme gestionEmp" << endl;
+    SEmploye employe;
+
+    employe.nom = "Martinez";
+    employe.prenom = "Tristan";
+
+    employe.dateEmbauche = { 15, 9, 2020 };
+    employe.datePriseFonction = { 1, 1, 2022 };
+
+    cout << "Bonjours et bienvenue dans le progamme gestionEmp" << endl;
+	saisirEmploye(employe);
+
+
 	return 0;
 }
+ 
