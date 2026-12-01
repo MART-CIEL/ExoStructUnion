@@ -9,6 +9,15 @@ struct SDate
     int annee; 
 };
 
+struct SEmploye
+{
+    string nom;
+    string prenom;
+
+    SDate dateEmbauche;
+    SDate datePriseFonction;
+};
+
 int main()
 {
 	cout << "Bonjours et bienvenue dans	le progamme gestionEmp" << endl;
